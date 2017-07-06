@@ -1,5 +1,0 @@
-NCL code
-
-perl
-
-shell
