@@ -2,7 +2,7 @@ This repository collates all the code I use to analyse large datasets such as fr
 
 |Language|Description|Location|
 |---|---|---|
-|NCL|[NCAR command language](https://www.ncl.ucar.edu/) is useful for data visualization. Has power in array manipulations. Works natively with files in formats such as netCDF and HDF. |[Wiki Page](https://github.com/rrbuchholz/code_database/wiki/NCAR-Command-Language)|
+|NCL|[NCAR command language](https://www.ncl.ucar.edu/) is useful for data visualization. It has power in array manipulations. Works natively with files in formats such as netCDF and HDF. |[Wiki Page](https://github.com/rrbuchholz/code_database/wiki/NCAR-Command-Language)|
 |Perl|   |   |
 |Shell|   |   |
 
