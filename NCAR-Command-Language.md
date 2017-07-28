@@ -2,11 +2,11 @@ Code for NCAR Command Language
 
 |Function/Script|Details|Image/output|Code|  
 |---|---|---|---|
-|data_processing(https://github.com/rrbuchholz/code_database/tree/master/ncl_programs/data_processing)|   |   |   | 
+|[data processing](https://github.com/rrbuchholz/code_database/tree/master/ncl_programs/data_processing)|   |   |   | 
 |   |   |   |   | 
-|extract_data()|   |   |   | 
+|[extract data]()|   |   |   | 
 |   |   |   |   | 
-|plot_maps()|   |   |   | 
+|[plot maps]()|   |   |   | 
 |   |   |   |   | 
-|plot_timeseries()|   |   |   | 
+|[plot timeseries]()|   |   |   | 
 |   |   |   |   | 
