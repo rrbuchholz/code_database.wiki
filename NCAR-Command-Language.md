@@ -1,4 +1,4 @@
-Code for NCAR Command Language
+Scripts and functions that I have developed in NCL.
 
 |   |Function/Script|Details|Image/output|
 |---|---|---|---|
