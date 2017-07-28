@@ -7,8 +7,8 @@ Code for NCAR Command Language
 |   |sum_CAMchem_emis.ncl|   |   |
 |[extract data]()|   |   |   |
 |   |subset-mopitt.ncl|   |   |
-|[plot maps]()|   |   |   |    |
-|   |   |   |   |plot_MOPITT_averages.ncl|
-|[plot timeseries]()|   |   |   |    |
-|   |   |   |   |bb_emiss_by_region.ncl|
-|   |   |   |   |sh_var_fit_v_meas.ncl|
+|[plot maps]()|   |   |   |
+|   |plot_MOPITT_averages.ncl|   |   |
+|[plot timeseries]()|   |   |   |
+|   |bb_emiss_by_region.ncl|   |   |
+|   |sh_var_fit_v_meas.ncl|   |   |
