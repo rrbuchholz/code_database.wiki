@@ -8,7 +8,7 @@ Scripts and functions that I have developed in NCL.
 |--> combine_qfed_finn_ers.ncl|  |   |
 |--> sum_CAMchem_emis.ncl|  |   |
 |[extract data]()|   |   |
-|--> subset-mopitt.ncl|   |netCDF files of |
+|--> subset-mopitt.ncl|Extract data over specific regions from level two (swath) files. A set of specified regions or a user defined region can be used. |netCDF files of |
 |[plot maps]()|   |   |
 |--> plot_MOPITT_averages.ncl|   |   |
 |[plot timeseries]()|   |   |
