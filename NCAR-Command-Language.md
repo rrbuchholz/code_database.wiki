@@ -8,7 +8,7 @@ Scripts and functions that I have developed in NCL.
 |combine_qfed_finn_ers.ncl|  |   |
 |sum_CAMchem_emis.ncl|  |   |
 |[**extract data**]()|   |   |
-|subset-mopitt.ncl|Extract data for a defined radius (default 1 deg) around station locations (specified or user-defined) from level two (swath) files. Default is daytime-only retrievals. Extracts whole dataset (2000-2017). |netCDF files of station subsets|
+|subset-mopitt.ncl|Extract data for a defined radius (default 1 deg) around station locations (specified or user-defined) from level two (swath) files. Default is daytime-only retrievals. Uses whole dataset (2000-2017). |netCDF files of station subsets|
 |[**plot maps**]()|   |   |
 |plot_MOPITT_averages.ncl|   |   |
 |[**plot timeseries**]()|   |   |
