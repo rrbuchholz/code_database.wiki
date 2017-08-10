@@ -1,7 +1,7 @@
 Scripts and functions that I have developed in NCL.
 
 |Function/Script|Details|Image/output|
-|---|---|---|
+|-------|---|---|
 |[analysis](https://github.com/rrbuchholz/code_database/tree/master/ncl_programs/analysis)|   |   |
 |&nbsp;&nbsp; lagged_corr_co_climate.ncl|  |[![Lagged Correlation in Maritime SEA](https://github.com/rrbuchholz/images/blob/master/MaritimeSEA_laggedcorr.png)](https://github.com/rrbuchholz/images/blob/master/MaritimeSEA_laggedcorr.png)|
 |[data processing](https://github.com/rrbuchholz/code_database/tree/master/ncl_programs/data_processing)|   |   |
