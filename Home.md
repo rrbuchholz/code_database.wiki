@@ -4,6 +4,6 @@ This Wiki refers to the repository that collates the code I use to analyze large
 |---|---|---|
 |NCL|[NCAR command language](https://www.ncl.ucar.edu/) is useful for data visualization. It has power in array manipulations. Works natively with files in formats such as netCDF and HDF. |[Wiki Page](https://github.com/rrbuchholz/code_database/wiki/NCAR-Command-Language)|
 |Perl|   |[Wiki Page](https://github.com/rrbuchholz/code_database/wiki/Perl-scripts)|
-|Shell|   |[Wiki Page](https://github.com/rrbuchholz/code_database/wiki/NCAR-Command-Language)|
+|Shell|   |[Wiki Page](https://github.com/rrbuchholz/code_database/wiki/Shell-Scripts)|
 
 
