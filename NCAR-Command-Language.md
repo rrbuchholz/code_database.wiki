@@ -3,7 +3,7 @@ Scripts and functions that I have developed in NCL.
 |Function/Script|Details|Image/output|
 |-------|---|---|
 |[**analysis**](https://github.com/rrbuchholz/code_database/tree/master/ncl_programs/analysis)|-------|-------|
-|lagged_corr_co_climate.ncl|Calculates lagged correlations between CO anomalies and climate indices, for a defined maximum lag. Correlates whole datasets and month ranges (currently Aug-Nov).|[![Lagged Correlation in Maritime SEA](https://github.com/rrbuchholz/images/blob/master/MaritimeSEA_laggedcorr.png)](https://github.com/rrbuchholz/images/blob/master/MaritimeSEA_laggedcorr.png)|
+|lagged_corr_co_climate.ncl|Calculates lagged correlations between CO anomalies and climate indices, up to a defined maximum lag. Correlates whole datasets and month ranges (currently Aug-Nov).|[![Lagged Correlation in Maritime SEA](https://github.com/rrbuchholz/images/blob/master/MaritimeSEA_laggedcorr.png)](https://github.com/rrbuchholz/images/blob/master/MaritimeSEA_laggedcorr.png)|
 |[**data processing**](https://github.com/rrbuchholz/code_database/tree/master/ncl_programs/data_processing)|   |   |
 |combine_qfed_finn_ers.ncl|  |   |
 |sum_CAMchem_emis.ncl|  |   |
