@@ -1,4 +1,7 @@
-Mainly tcsh so far.
+Shell scripts help automate monotonous, repetitive linux tasks.
 
-|   |Function/Script|Details|Image/output|
-|---|---|---|---|
+|Function/Script|Details|Result|
+|---|---|---|
+|automate.csh|   |   |
+|caldera.csh|   |   |
+|geyser.csh|   |   |
