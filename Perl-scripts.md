@@ -1,4 +1,4 @@
-I mainly use perl to automate file manipulations, often calling in other tools such as netCDF operators (NCO) to combine or perform statistical operations on subsets of large data files.
+I mainly use perl to automate file handling and processing, often calling in other tools such as netCDF operators ([NCO](https://github.com/nco/nco)) to combine or perform statistical operations on subsets of large data files.
 
 |Function/Script|Details|Result|
 |---|---|---|
