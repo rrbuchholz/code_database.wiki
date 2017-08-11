@@ -2,9 +2,11 @@ I mainly use perl to automate file manipulations, often calling in other tools s
 
 |Function/Script|Details|Result|
 |---|---|---|
+|Small file processing|   |   |
+|rename_files.pl|   |   |
+|Large file manipulations|   |   |
 |average_burning.pl|   |   |
 |average_mopitt.pl|   |   |
-|rename_files.pl|   |   |
 |sd_burning.pl|   |   |
 |sd_mopitt.pl|   |   |
 |subset_CAMchem.pl|   |   |
