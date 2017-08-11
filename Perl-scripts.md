@@ -1,4 +1,12 @@
-A list of perl programs.
+I mainly use perl to automate file manipulations, often calling in other tools such as netCDF operators (NCO).
 
-|   |Function/Script|Details|Image/output|
-|---|---|---|---|
+|Function/Script|Details|Image/output|
+|---|---|---|
+|average_burning.pl|   |   |
+|average_mopitt.pl|   |   |
+|rename_files.pl|   |   |
+|sd_burning.pl|   |   |
+|sd_mopitt.pl|   |   |
+|subset_CAMchem.pl|   |   |
+|subset_avg_CAMchem.pl|   |   |
+|timeavg_CAMchem.pl|   |   |
