@@ -3,7 +3,7 @@ Scripts and functions that I have developed in NCL.
 |Function/Script|Details|Image/output|
 |-------|---|---|
 |[**analysis**](https://github.com/rrbuchholz/code_database/tree/master/ncl_programs/analysis)|  |  |
-|lagged_corr_co_climate.ncl|Calculates lagged correlations between CO anomalies and climate indices, up to a defined maximum lag. Uses whole datasets and month ranges (currently Aug-Nov).|[![Lagged Correlation in Maritime SEA](https://github.com/rrbuchholz/images/blob/master/MaritimeSEA_laggedcorr.png)](https://github.com/rrbuchholz/images/blob/master/MaritimeSEA_laggedcorr.png)|
+|lagged_corr_co_climate.ncl|Calculates lagged correlations between CO anomalies and climate indices, up to a defined maximum lag. Uses both whole datasets and month ranges (currently Aug-Nov).|[![Lagged Correlation in Maritime SEA](https://github.com/rrbuchholz/images/blob/master/MaritimeSEA_laggedcorr.png)](https://github.com/rrbuchholz/images/blob/master/MaritimeSEA_laggedcorr.png)|
 |[**data processing**](https://github.com/rrbuchholz/code_database/tree/master/ncl_programs/data_processing)|   |   |
 |combine_qfed_finn_ers.ncl|Use QFED CO_2 or CO with FINN emission factors over 4 different land types to create input biomass burning emission files for CAM-chem. Re-grids to 2x2 or 1x1 horizontal resolution. |   |
 |sum_CAMchem_emis.ncl|Sums emissions over specified regions for later analysis.|netCDF files of timeseries averaged over defined regions - one file per species.|
@@ -13,4 +13,4 @@ Scripts and functions that I have developed in NCL.
 |plot_MOPITT_averages.ncl|   |   |
 |[**plot timeseries**]()|   |   |
 |bb_emiss_by_region.ncl|   |   |
-|sh_var_fit_v_meas.ncl|   |   |
+|sh_var_fit_v_meas.ncl|Uses the output from statistical model results (timeseries) with measurement anomalies to create timeseries plots and residuals. Focuses on Aug to Nov.|   |
