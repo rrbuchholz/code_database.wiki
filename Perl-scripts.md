@@ -1,6 +1,6 @@
 I mainly use perl to automate file manipulations, often calling in other tools such as netCDF operators (NCO).
 
-|Function/Script|Details|Image/output|
+|Function/Script|Details|Result|
 |---|---|---|
 |average_burning.pl|   |   |
 |average_mopitt.pl|   |   |
