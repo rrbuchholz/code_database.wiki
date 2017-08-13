@@ -12,5 +12,7 @@ Scripts and functions that I have developed in NCL.
 |[**plot maps**]()|   |   |
 |plot_MOPITT_averages.ncl|   |   |
 |[**plot timeseries**]()|   |   |
+|anomaly_plot.ncl|   |   |
+|climate_indices_plot.ncl|   |   |
 |bb_emiss_by_region.ncl|   |   |
 |sh_var_fit_v_meas.ncl|Uses the output from statistical model results (timeseries) with measurement anomalies to create timeseries plots and residuals. Focuses on Aug to Nov. Can use two or three different model files.|![Measured versus modeled timeseries]()|
