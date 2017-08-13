@@ -7,11 +7,11 @@ Scripts and functions that I have developed in NCL.
 |[**data processing**](https://github.com/rrbuchholz/code_database/tree/master/ncl_programs/data_processing)|   |   |
 |combine_qfed_finn_ers.ncl|Use QFED CO_2 or CO with FINN emission factors over 4 different land types to create input biomass burning emission files for CAM-chem. Re-grids to 2x2 or 1x1 horizontal resolution. |netCDF files of emissions|
 |sum_CAMchem_emis.ncl|Sums emissions over specified regions for later analysis.|netCDF files of timeseries averaged over defined regions - one file per species.|
-|[**extract data**]()|   |   |
+|[**extract data**](https://github.com/rrbuchholz/code_database/tree/master/ncl_programs/extract_data)|   |   |
 |subset-mopitt.ncl|Extract data for a defined radius (default 1 deg) around station locations (specified or user-defined) from level two (swath) files. Default is daytime-only retrievals. Uses whole dataset (2000-2017). |netCDF files of station subsets|
-|[**plot maps**]()|   |   |
+|[**plot maps**](https://github.com/rrbuchholz/code_database/tree/master/ncl_programs/plot_maps)|   |   |
 |plot_MOPITT_averages.ncl|   |   |
-|[**plot timeseries**]()|   |   |
+|[**plot timeseries**](https://github.com/rrbuchholz/code_database/tree/master/ncl_programs/plot_timeseries)|   |   |
 |anomaly_plot.ncl|   |   |
 |climate_indices_plot.ncl|Plots climate index anomalies between set dates. Can write out as month averages if input data is higher time resolution.|   |
 |bb_emiss_by_region.ncl|   |   |
