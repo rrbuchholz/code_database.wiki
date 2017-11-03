@@ -5,8 +5,8 @@ Scripts and functions that I have developed using NCL.
 |[**analysis**](https://github.com/rrbuchholz/code_database/tree/master/ncl_programs/analysis)|  |  |
 |lagged_corr_co_climate.ncl|Calculates lagged correlations between CO anomalies and climate indices, up to a defined maximum lag. Uses both whole datasets and month ranges (currently Aug-Nov).|[![Lagged Correlation in Maritime SEA](https://github.com/rrbuchholz/images/blob/master/MaritimeSEA_laggedcorr.png)](https://github.com/rrbuchholz/images/blob/master/MaritimeSEA_laggedcorr.png)|
 |[**data processing**](https://github.com/rrbuchholz/code_database/tree/master/ncl_programs/data_processing)|   |   |
-|combine_qfed_finn_ers.ncl|Use QFED CO_2 or CO with FINN emission factors over 4 different land types to create input biomass burning emission files for CAM-chem. Re-grids to 2x2 or 1x1 horizontal resolution. |netCDF files of emissions|
-|sum_CAMchem_emis.ncl|Sums emissions over specified regions for later analysis.|netCDF files of timeseries averaged over defined regions - one file per species.|
+|combine_qfed_finn_ers.ncl|Use QFED CO_2 or CO with FINN emission factors over 4 different land types to create input biomass burning emission files for CAM-chem. Re-grids to 2x2 or 1x1 horizontal resolution. |Files: netCDF format, emissions input for CAM-chem|
+|sum_CAMchem_emis.ncl|Sums emissions over specified regions for later analysis.|Files: netCDF format, timeseries averaged over defined regions - one file per species.|
 |[**extract data**](https://github.com/rrbuchholz/code_database/tree/master/ncl_programs/extract_data)|   |   |
 |subset-mopitt.ncl|Extract data for a defined radius (default 1 deg) around station locations (specified or user-defined) from level two (swath) files. Default is daytime-only retrievals. Uses whole dataset (2000-2017). |netCDF files of station subsets|
 |[**plot maps**](https://github.com/rrbuchholz/code_database/tree/master/ncl_programs/plot_maps)|   |   |
