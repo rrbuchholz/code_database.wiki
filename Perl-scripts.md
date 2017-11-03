@@ -2,9 +2,9 @@ I mainly use perl to automate file handling and processing, often calling in oth
 
 |Function/Script|Details|Result|
 |---|---|---|
-|Small file processing|   |   |
+|**Small file processing**|   |   |
 |rename_files.pl|   |   |
-|Large file manipulations|   |   |
+|**Large file manipulations**|   |   |
 |average_burning.pl|   |   |
 |average_mopitt.pl|   |   |
 |sd_burning.pl|   |   |
