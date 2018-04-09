@@ -4,7 +4,7 @@ Scripts and functions that I have developed using NCL.
 | Function types | Details |
 |-------|---|
 | [**analysis**](https://github.com/rrbuchholz/code_database/wiki/NCL-analysis) | Lagged correlations |
-| [**data processing**]| Anomaly calculations, emission processing  |
+| [**data processing**](https://github.com/rrbuchholz/code_database/wiki/NCL-data-processing)| Anomaly calculations, emission processing  |
 
 
 
