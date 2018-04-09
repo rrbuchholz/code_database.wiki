@@ -4,4 +4,6 @@ Shell scripts help automate monotonous, repetitive linux tasks.
 |---|---|---|
 |automate.csh|   |   |
 |caldera.csh|   |   |
+|concat_emiss.sh|Join several emission inventory input files into one using ncrcat. | NetCDF file |
 |geyser.csh|   |   |
+|transform_emiss.sh|   |   |
